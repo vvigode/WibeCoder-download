@@ -3,7 +3,7 @@
   <desc id="desc">Настольная среда для Windows: редактор, терминал и агент. Облачные модели оплачиваются рублями.</desc>
   <rect width="1200" height="440" rx="28" fill="#181818"/>
   <g font-family="Segoe UI, system-ui, sans-serif">
-    <text x="64" y="108" fill="#9d9d9d" font-size="18" letter-spacing="1.5">НАСТОЛЬНАЯ СРЕДА · WINDOWS</text>
+    <text x="64" y="108" fill="#9d9d9d" font-size="18" letter-spacing="1.5">WINDOWS И MACOS</text>
     <text x="64" y="188" fill="#f5f5f5" font-size="72" font-weight="650">WibeCoder</text>
     <text x="64" y="244" fill="#cccccc" font-size="26">Редактор, терминал и агент.</text>
     <text x="64" y="284" fill="#9d9d9d" font-size="26">Облако оплачивается рублями.</text>
