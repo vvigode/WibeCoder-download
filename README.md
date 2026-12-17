@@ -1,6 +1,6 @@
 # WibeCoder
 
-![WibeCoder: редактор, агент и терминал. Windows, macOS и Linux.](assets/hero.svg)
+![WibeCoder: редактор, агент и терминал. Windows, macOS и Linux.](assets/cover.svg)
 
 Настольная среда для кода. Агент читает проект, предлагает правки и запускает команды. Модели идут через AITUNNEL или через локальный шлюз на этом компьютере.
 
