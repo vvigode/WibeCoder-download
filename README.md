@@ -2,11 +2,17 @@
 
 ![WibeCoder: редактор, терминал и агент. Облачные модели оплачиваются рублями.](assets/hero.svg)
 
-Портативная среда для Windows. Файл запускается без установки и без аккаунта.
+Настольная среда для Windows и macOS. Файл запускается без аккаунта.
 
-**[Скачать WibeCoder 1.0.0](https://github.com/vvigode/WibeCoder-download/releases/download/1.0.0/WibeCoder.1.0.0.exe)**
+## Скачать
 
-Около 158 МБ. Страница релиза: [WibeCoder 1.0.0](https://github.com/vvigode/WibeCoder-download/releases/tag/1.0.0).
+**Windows:** [WibeCoder 1.0.0.exe](https://github.com/vvigode/WibeCoder-download/releases/download/1.0.0/WibeCoder.1.0.0.exe) (около 158 МБ, без установки)
+
+**macOS Apple Silicon:** [WibeCoder-1.0.0-arm64.dmg](https://github.com/vvigode/WibeCoder-download/releases/download/1.0.0/WibeCoder-1.0.0-arm64.dmg)
+
+**macOS Intel:** [WibeCoder-1.0.0-x64.dmg](https://github.com/vvigode/WibeCoder-download/releases/download/1.0.0/WibeCoder-1.0.0-x64.dmg)
+
+Все файлы также лежат на странице [релиза 1.0.0](https://github.com/vvigode/WibeCoder-download/releases/tag/1.0.0).
 
 ## Что внутри
 
@@ -18,12 +24,12 @@
 
 ## Как начать
 
-1. Запусти `WibeCoder 1.0.0.exe`.
+1. Запусти файл для своей системы.
 2. Открой папку проекта.
 3. Для облака возьми ключ на [aitunnel.ru](https://aitunnel.ru/?r=62737). Шлюз на `127.0.0.1` работает без этого ключа.
+
+На Mac при первом запуске открой файл правым кликом и выбери «Открыть»: сборка без подписи Apple. На Windows может появиться предупреждение SmartScreen.
 
 ## Ограничения
 
 Языковые серверы, отладчик и webview, которым нужен полный протокол VS Code, работают не полностью. Панели и команды расширений запускаются.
-
-При первом запуске Windows может показать предупреждение SmartScreen.
