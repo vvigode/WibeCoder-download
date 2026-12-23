@@ -382,5 +382,4 @@ Monaco Editor используется как компонент редакти�
 
 - [Скачать WibeCoder](https://github.com/vvigode/WibeCoder-download/releases)
 - [Релиз 1.0.1](https://github.com/vvigode/WibeCoder-download/releases/tag/1.0.0)
-- [Исходный код и внутренние проверки](https://github.com/vvigode/WibeCoder)
 - [AITUNNEL](https://aitunnel.ru/?r=62737)
