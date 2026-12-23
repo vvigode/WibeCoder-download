@@ -16,7 +16,7 @@
 
 | Платформа | Сборка | Архитектура |
 |---|---|---|
-| Windows | [Без установки, около 153 МБ](https://github.com/vvigode/WibeCoder-download/releases/download/1.0.0/WibeCoder.1.0.1.exe) · [Установщик](https://github.com/vvigode/WibeCoder-download/releases/download/1.0.0/WibeCoder-Setup-1.0.1.exe) | x64 |
+| Windows | [Без установки, около 141 МБ](https://github.com/vvigode/WibeCoder-download/releases/download/1.0.0/WibeCoder.1.0.1.exe) · [Установщик](https://github.com/vvigode/WibeCoder-download/releases/download/1.0.0/WibeCoder-Setup-1.0.1.exe) | x64 |
 | macOS | [Apple Silicon](https://github.com/vvigode/WibeCoder-download/releases/download/1.0.0/WibeCoder-1.0.1-arm64.dmg) · [Intel](https://github.com/vvigode/WibeCoder-download/releases/download/1.0.0/WibeCoder-1.0.1-x64.dmg) | ARM64 / x64 |
 | Linux | [AppImage](https://github.com/vvigode/WibeCoder-download/releases/download/1.0.0/WibeCoder-1.0.1.AppImage) | x64 |
 
